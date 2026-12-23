@@ -37,4 +37,4 @@
 直接运行主脚本即可开始训练并生成文本：
 
 ```bash
-python minigpt.py
+python tiny_GPT.py
