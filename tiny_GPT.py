@@ -14,7 +14,7 @@ decode = lambda ids: ''.join([itos[i] for i in ids])
 data = torch.tensor(encode(text), dtype = torch.long)
 V, T, D = len(chars), 16, 32
 
-# Get batch
+# Get batches
 def get_batch(data, block_size):
     ix = torch.randint(len(data) - block_size, (1,)).item()
     x = data[ix: ix + block_size]
